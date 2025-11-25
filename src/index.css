@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0F172A; /* Slate 900 - Deep Premium Blue/Black */
+  --color-primary-light: #1E293B; /* Slate 800 */
+  --color-secondary: #C29B40; /* Muted Gold/Bronze */
+  --color-secondary-hover: #A17F2E;
+  --color-dark: #020617;
+  --color-light: #F8FAFC;
+  --color-surface: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-light text-slate-700 antialiased;
+}
+
+.glass {
+  @apply backdrop-blur-md bg-white/90 border-b border-white/20;
+}
+
+.glass-dark {
+  @apply backdrop-blur-md bg-dark/90 border-b border-white/5;
+}
+
+.section-title {
+  @apply text-secondary font-bold uppercase tracking-[0.2em] text-sm mb-3 block;
+}
+
+.heading-2 {
+  @apply text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6 leading-tight;
+}
+
+.btn-primary {
+  @apply bg-secondary text-white font-bold py-4 px-8 rounded-none uppercase tracking-wider hover:bg-secondary-hover transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1;
+}
+
+.btn-outline {
+  @apply border-2 border-white text-white font-bold py-4 px-8 rounded-none uppercase tracking-wider hover:bg-white hover:text-primary transition-all duration-300;
+}
